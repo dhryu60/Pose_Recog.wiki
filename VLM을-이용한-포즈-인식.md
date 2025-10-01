@@ -32,6 +32,9 @@ Gemini 2.5 Flash 모델의 **정교한 문맥 이해 능력**과 **복잡한 논
 4.  **성공적인 묘사:** 질문을 **"What pose?"**와 같이 단순하게 변경하고, 이미지 경로를 정확히 입력했을 때, LLaVA는 **이미지 속 인물의 동작("walking down the street", "holding a guitar case")을 성공적으로 묘사**했습니다.
 5.  **성능 향상:** GPU를 사용할 경우 로컬 모델의 추론 속도를 획기적으로 높일 수 있음을 확인했습니다.
 
+<img width="1660" height="251" alt="image" src="https://github.com/user-attachments/assets/ffbc6516-e6ff-42ae-87cb-a7fe61044f64" />
+
+
 ---
 
 ## 💡 결론적 비교
