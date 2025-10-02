@@ -14,6 +14,9 @@ Gemini 2.5 Flash 모델의 **정교한 문맥 이해 능력**과 **복잡한 논
     * 코드 실행 시, Gemini 서버로 이미지와 **10가지 포즈 정의**라는 긴 텍스트 문맥을 함께 전송했습니다.
 4.  **결과:** Gemini는 이미지의 시각적 특징을 정확히 분석하고, **"5. 허리 숙임 포즈"**를 선택하는 등 사용자 정의 기준에 따른 **정확하고 논리적인 추론**을 성공적으로 수행했습니다.
 
+![my_pose](https://github.com/user-attachments/assets/34add5de-e668-4d3e-a7fa-65970dae9f76)
+
+
 <img width="1698" height="644" alt="image" src="https://github.com/user-attachments/assets/b6256841-c04e-445a-b92d-8a5bb625dd6d" />
 
 
@@ -34,6 +37,9 @@ Gemini 2.5 Flash 모델의 **정교한 문맥 이해 능력**과 **복잡한 논
     * **LLaVA는 복잡한 문맥(10가지 포즈 정의)을 따르는 데 실패**하고 단순 묘사에 머물렀습니다. 이는 모델의 추론 능력 및 긴 문맥 처리의 한계로 확인되었습니다.
 4.  **성공적인 묘사:** 질문을 **"What pose?"**와 같이 단순하게 변경하고, 이미지 경로를 정확히 입력했을 때, LLaVA는 **이미지 속 인물의 동작("walking down the street", "holding a guitar case")을 성공적으로 묘사**했습니다.
 5.  **성능 향상:** GPU를 사용할 경우 로컬 모델의 추론 속도를 획기적으로 높일 수 있음을 확인했습니다.
+
+![gettyimages_working](https://github.com/user-attachments/assets/5399b9b0-7fa7-435c-a89e-a318df1f86d0)
+
 
 <img width="1660" height="251" alt="image" src="https://github.com/user-attachments/assets/ffbc6516-e6ff-42ae-87cb-a7fe61044f64" />
 
