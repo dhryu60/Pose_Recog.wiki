@@ -14,7 +14,7 @@ Gemini 2.5 Flash 모델의 **정교한 문맥 이해 능력**과 **복잡한 논
     * 코드 실행 시, Gemini 서버로 이미지와 **10가지 포즈 정의**라는 긴 텍스트 문맥을 함께 전송했습니다.
 4.  **결과:** Gemini는 이미지의 시각적 특징을 정확히 분석하고, **"5. 허리 숙임 포즈"**를 선택하는 등 사용자 정의 기준에 따른 **정확하고 논리적인 추론**을 성공적으로 수행했습니다.
 
-<img src="https://github.com/user-attachments/assets/34add5de-e668-4d3e-a7fa-65970dae9f76" width="60%">
+<img src="https://github.com/user-attachments/assets/34add5de-e668-4d3e-a7fa-65970dae9f76" width="40%">
 
 
 <img width="1698" height="644" alt="image" src="https://github.com/user-attachments/assets/b6256841-c04e-445a-b92d-8a5bb625dd6d" />
