@@ -17,7 +17,7 @@ Gemini 2.5 Flash 모델의 **정교한 문맥 이해 능력**과 **복잡한 논
 <img src="https://github.com/user-attachments/assets/34add5de-e668-4d3e-a7fa-65970dae9f76" width="40%">
 
 
-<img width="1698" height="644" alt="image" src="https://github.com/user-attachments/assets/b6256841-c04e-445a-b92d-8a5bb625dd6d" />
+<img width="1706" height="459" alt="image" src="https://github.com/user-attachments/assets/5026c30d-729b-44c0-a88b-9400e6257bea" />
 
 
 ---
