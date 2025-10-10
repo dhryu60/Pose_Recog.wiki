@@ -63,4 +63,22 @@ MPII 주석 파일의 표준 구조는 `RELEASE.annolist[i].annorect[j].act`에 
 
 ---
 
-**결론적으로,** 오늘 작업은 MPII 데이터셋의 까다로운 구조 문제를 해결하고, 활동 정보와 이미지 파일명을 성공적으로 결합한 후, 이를 바탕으로 데이터 분류 및 파일 정리 자동화까지 완료한 매우 생산적인 작업이었습니다.
+오늘 작업은 MPII 데이터셋의 까다로운 구조 문제를 해결하고, 활동 정보와 이미지 파일명을 성공적으로 결합한 후, 이를 바탕으로 데이터 분류 및 파일 정리 자동화까지 완료.
+
+mpii_activities_with_images.csv :  
+
+<img width="1586" height="1342" alt="image" src="https://github.com/user-attachments/assets/d80ab264-c650-4869-9ce9-d4da22380782" />
+
+**'home activities'**인 행만 필터링 : 
+
+<img width="1023" height="1236" alt="image" src="https://github.com/user-attachments/assets/0a246903-5f98-4ec8-a3b9-a8e7f9c20493" />
+
+<img width="1128" height="1052" alt="image" src="https://github.com/user-attachments/assets/c1e57cc0-9c0e-41c8-8ea4-ed6f94a833aa" />
+
+
+
+
+
+
+
+
