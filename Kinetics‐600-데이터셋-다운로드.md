@@ -1,3 +1,4 @@
+## 링크 : https://github.com/cvdfoundation/kinetics-dataset
 
 ## 💾 Kinetics-600 다운로드 과정 기록 및 해결책 요약
 
