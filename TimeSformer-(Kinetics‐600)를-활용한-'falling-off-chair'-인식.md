@@ -1,5 +1,5 @@
 
-# 📝 TimeSformer (Kinetics-600)를 활용한 'alling off chair' 데모 문서
+# 📝 TimeSformer (Kinetics-600)를 활용한 'falling off chair' 데모 문서
 
 ## 1\. 개요 및 목표
 
@@ -176,4 +176,4 @@ if __name__ == "__main__":
 
 ### 4.3. 결론
 
-Kinetics-600으로 학습된 **TimeSformer** 모델은 **'falling off chair'** 동작을 \*\*77.04%\*\*의 높은 확률로 정확하게 인식했습니다. 이로써 **실내 ADL 안전 모니터링**을 위한 핵심 동작 인식 데모가 성공적으로 완료되었습니다.
+Kinetics-600으로 학습된 **TimeSformer** 모델은 **'falling off chair'** 동작을 77.04%의 높은 확률로 정확하게 인식했습니다.
