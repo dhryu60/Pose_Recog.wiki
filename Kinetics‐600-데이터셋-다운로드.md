@@ -1,7 +1,7 @@
 
 ## 💾 Kinetics-600 다운로드 과정 기록 및 해결책 요약
 
-이 기록은 **Windows 환경의 구형 `wget`에서 발생한 문제를 해결하고, WSL (Linux용 Windows 하위 시스템) 환경을 구축하여 데이터 다운로드를 성공적으로 시작**한 과정을 담고 있습니다.
+이 기록은 **Windows 환경의 구형 `wget`에서 발생한 문제를 해결하고, WSL (Windows Subsystem for Linux, Linux용 Windows 하위 시스템) 환경을 구축하여 데이터 다운로드를 성공적으로 시작**한 과정을 담고 있습니다.
 
 ### 1\. 초기 문제 발생: `wget.exe` 명령 인식 오류
 
