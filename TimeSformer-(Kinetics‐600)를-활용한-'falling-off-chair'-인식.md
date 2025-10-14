@@ -5,7 +5,7 @@
 
 ### 1.1. 목표
 
-ADL(일상생활 동작) 모니터링을 위해 Kinetics-600 데이터셋으로 학습된 TimeSformer 모델을 사용하여 **'falling off chair' (의자에서 넘어지기) 동작을 정확하게 인식**하고 그 확률을 확인합니다.
+ADL(일상생활 동작) 모니터링을 위해 Kinetics-600 데이터셋으로 학습된 TimeSformer 모델을 사용하여 **'falling off chair' (의자에서 넘어지기) 동작을 정확하게 인식**하고 그 확률을 확인.
 
 ### 1.2. 사용 모델 및 학습셋
 
@@ -28,7 +28,7 @@ ADL(일상생활 동작) 모니터링을 위해 Kinetics-600 데이터셋으로 
 
 ### 2.2. 종속성 충돌 해결 (Numpy 이슈)
 
-`opencv-python`과 `numpy` 간의 호환성 문제(버전 충돌)가 발생할 경우, 안정적인 버전으로 `numpy`를 명시적으로 다운그레이드하여 해결합니다.
+`opencv-python`과 `numpy` 간의 호환성 문제(버전 충돌)가 발생할 경우, 안정적인 버전으로 `numpy`를 명시적으로 다운그레이드하여 해결.
 
 ```bash
 # numpy 2.3.0 미만의 호환되는 버전으로 설치
@@ -39,7 +39,7 @@ ADL(일상생활 동작) 모니터링을 위해 Kinetics-600 데이터셋으로 
 
 ## 3\. 데모 실행 코드
 
-Kinetics-600 모델 ID를 사용하여 비디오 프레임을 샘플링하고 추론을 수행하는 Python 스크립트입니다.
+Kinetics-600 모델 ID를 사용하여 비디오 프레임을 샘플링하고 추론을 수행하는 Python 스크립트.
 
 ### 3.1. 스크립트 파일 (`timesformer_infer.py`)
 
@@ -158,7 +158,8 @@ if __name__ == "__main__":
 
 ## 4\. 데모 실행 및 결과
 
-- 데모 영상 : https://github.com/user-attachments/assets/19520bd6-c94c-438c-ac93-8914af325ab1
+- 데모 영상 : https://github.com/user-attachments/assets/19520bd6-c94c-438c-ac93-8914af325ab1   
+<img width="589" height="1032" alt="image" src="https://github.com/user-attachments/assets/8227487e-6fc0-4f13-a5b4-7a620e790fe1" />
 
 
 
