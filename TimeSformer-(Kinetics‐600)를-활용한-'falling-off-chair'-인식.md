@@ -1,5 +1,4 @@
 
-# 📝 TimeSformer (Kinetics-600)를 활용한 'falling off chair' 데모 문서
 
 ## 1\. 개요 및 목표
 
