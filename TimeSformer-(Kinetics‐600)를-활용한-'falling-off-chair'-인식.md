@@ -176,4 +176,4 @@ if __name__ == "__main__":
 
 ### 4.3. 결론
 
-Kinetics-600으로 학습된 **TimeSformer** 모델은 **'falling off chair'** 동작을 **77.04%**의 높은 확률로 정확하게 인식했습니다.
+Kinetics-600으로 학습된 **TimeSformer** 모델은 **'falling off chair'** 동작을 ******77.04%******의 높은 확률로 정확하게 인식했습니다.
