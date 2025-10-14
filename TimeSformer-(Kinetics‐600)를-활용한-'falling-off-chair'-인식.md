@@ -158,7 +158,9 @@ if __name__ == "__main__":
 
 ## 4\. 데모 실행 및 결과
 
-- 데모 영상 : [falling_off_chair_video.py](https://github.com/user-attachments/files/22897672/falling_off_chair_video.py)   
+- 데모 영상 : https://github.com/user-attachments/assets/19520bd6-c94c-438c-ac93-8914af325ab1
+
+
 
 ### 4.1. 실행 명령어
 
