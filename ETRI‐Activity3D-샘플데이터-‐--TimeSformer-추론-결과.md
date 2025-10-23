@@ -6,7 +6,6 @@ https://ai4robot.github.io/etri-activity3d/#
 <img width="591" height="263" alt="image" src="https://github.com/user-attachments/assets/53836eba-416c-49b5-90ee-2769f67f98a4" />
 
 
-
 ## 📈 TimeSformer 추론 결과 분석
 | 비디오 파일 | TimeSformer 예측 (Top 5) | 핵심 ADL/IADL 카테고리 (가장 적합한 것) | 해석 및 평가 |
 | :--- | :--- | :--- | :--- |
